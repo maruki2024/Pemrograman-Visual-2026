@@ -1,8 +1,6 @@
----
-
 ### 3. Pertemuan 3 (`Pertemuan3-Operator-dan-Struktur-Pengendalian/README.md`)
 
-```markdown
+```
 # Operator dan Struktur Pengendalian
 
 ## 1. Pengertian Operator
