@@ -1,7 +1,6 @@
-### Pertemuan 3
-
-```
 # Operator dan Struktur Pengendalian
+
+---
 
 ## 1. Pengertian Operator
 **Operator** adalah simbol khusus yang digunakan untuk melakukan operasi tertentu pada satu atau lebih nilai yang disebut *operand*. Jenis-jenis operator terbagi menjadi lima kategori utama:
@@ -38,8 +37,8 @@ Digunakan untuk membandingkan dua nilai (angka atau teks) dan menghasilkan nilai
 | `<>` / `!=` | Tidak sama dengan | Mengecek apakah dua nilai tidak sama | `5 <> 3` $\rightarrow$ `True` |
 | `>` | Lebih besar dari | Mengecek apakah nilai kiri lebih besar dari kanan | `7 > 3` $\rightarrow$ `True` |
 | `<` | Lebih kecil dari | Mengecek apakah nilai kiri lebih kecil dari kanan | `2 < 4` $\rightarrow$ `True` |
-| `>=` | Lebih besar atau sama dengan | Mengecek apakah nilai kiri lebih besar atau sama dengan kanan | `5 >= 5` $\rightarrow$ `True` |
-| `<=` | Lebih kecil atau sama dengan | Mengecek apakah nilai kiri lebih kecil atau sama dengan kanan | `3 <= 7` $\rightarrow$ `True` |
+| `>=` | Lebih besar atau sama dengan | Mengecek nilai kiri lebih besar atau sama dengan kanan | `5 >= 5` $\rightarrow$ `True` |
+| `<=` | Lebih kecil atau sama dengan | Mengecek nilai kiri lebih kecil atau sama dengan kanan | `3 <= 7` $\rightarrow$ `True` |
 
 ### D. Operator Logika
 Menghubungkan beberapa ekspresi boolean untuk menghasilkan satu nilai kebenaran akhir.
