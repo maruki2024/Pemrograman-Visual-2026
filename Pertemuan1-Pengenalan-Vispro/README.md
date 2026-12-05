@@ -1,7 +1,5 @@
 # Pengenalan Pemrograman Visual
 
-**Dosen/Pemateri:** Shata Diyaul Haq
-
 ---
 
 ## 1. Pengertian Visual Programming
