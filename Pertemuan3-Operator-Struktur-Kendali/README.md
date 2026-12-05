@@ -1,4 +1,4 @@
-### 3. Pertemuan 3 (`Pertemuan3-Operator-dan-Struktur-Pengendalian/README.md`)
+### Pertemuan 3
 
 ```
 # Operator dan Struktur Pengendalian
